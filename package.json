@@ -1,0 +1,63 @@
+{
+  "name": "orca-mcp-tools",
+  "version": "1.0.0",
+  "description": "A comprehensive Node.js wrapper for Orca Notes MCP (Model Context Protocol) API",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node examples/test-simple.js",
+    "examples": "node examples/basic.js",
+    "test:simple": "node examples/test-simple.js",
+    "lint": "eslint src/",
+    "docs": "jsdoc -c jsdoc.config.js"
+  },
+  "keywords": [
+    "orca",
+    "notes",
+    "mcp",
+    "model-context-protocol",
+    "api",
+    "wrapper",
+    "javascript",
+    "node"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/orca-mcp-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/orca-mcp-tools/issues"
+  },
+  "homepage": "https://github.com/yourusername/orca-mcp-tools#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "devDependencies": {},
+  "peerDependencies": {},
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.js"
+    },
+    "./utils": {
+      "import": "./src/utils.js",
+      "require": "./src/utils.js"
+    },
+    "./query-builder": {
+      "import": "./src/query-builder.js",
+      "require": "./src/query-builder.js"
+    }
+  }
+}
